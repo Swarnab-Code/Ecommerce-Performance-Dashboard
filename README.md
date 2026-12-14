@@ -117,7 +117,6 @@ Available slicers:
 - 📅 **Month**
 - 🌍 **Country**
 - 🏷️ **Product Category**
-- 🔄 **Transaction Status**
 
 Use the slicers to filter the dashboard and explore how sales performance changes across different months, countries, categories, and transaction statuses.
 
