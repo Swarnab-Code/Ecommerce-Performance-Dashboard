@@ -10,6 +10,12 @@ The **E-Commerce Order & Customer Analytics Platform** analyses six months of e-
 
 The project demonstrates an end-to-end Excel analytics workflow, from data preparation to interactive business reporting.
 
+## 🖼️ Dashboard Screenshots
+
+### 1. Main Dashboard
+
+![Main Dashboard](SCREENSHOTS\Dashboard.png)
+
 ## 🎯 Project Objectives
 
 - 🧹 Clean and transform raw e-commerce transaction data.
@@ -24,7 +30,7 @@ The project demonstrates an end-to-end Excel analytics workflow, from data prepa
 ## 📂 Dataset Information
 
 | Attribute | Details |
-|---|---|
+| --- | --- |
 | Dataset | E-Commerce Transaction Dataset |
 | Data records in current workbook | 48,488 |
 | Time period | January–June 2026 |
@@ -34,7 +40,8 @@ The project demonstrates an end-to-end Excel analytics workflow, from data prepa
 
 ### 🧾 Dataset Columns
 
-**Original transaction fields**
+#### Original transaction fields
+
 - `InvoiceNo` – Transaction or invoice identifier.
 - `StockCode` – Product identifier.
 - `ProductName` – Name of the product.
@@ -46,7 +53,8 @@ The project demonstrates an end-to-end Excel analytics workflow, from data prepa
 - `CustomerName` – Customer name.
 - `Country` – Country associated with the transaction.
 
-**Additional analysis fields**
+#### Additional analysis fields
+
 - `TransactionStatus` – Classification of the transaction.
 - `SalesAmount` – Sales amount calculated for the transaction line.
 - `QuantitySold` – Quantity considered for sales analysis.
@@ -99,7 +107,7 @@ The displayed KPI values can change when the relevant analysis filters are chang
 The workbook includes these analytical views:
 
 | Analysis | Purpose |
-|---|---|
+| --- | --- |
 | Monthly Revenue Trend | Tracks revenue across the six-month period. |
 | Top 10 Products by Revenue | Highlights the products generating the highest revenue. |
 | Category-wise Revenue Distribution | Compares revenue contributions by product category. |
@@ -114,6 +122,7 @@ The workbook includes these analytical views:
 The Dashboard worksheet provides an interactive view of the project’s sales analysis.
 
 Available slicers:
+
 - 📅 **Month**
 - 🌍 **Country**
 - 🏷️ **Product Category**
