@@ -14,7 +14,7 @@ The project demonstrates an end-to-end Excel analytics workflow, from data prepa
 
 ### 1. Main Dashboard
 
-![Main Dashboard](SCREENSHOTS\Dashboard.png)
+![Main Dashboard](SCREENSHOTS/Dashboard.png)
 
 ## 🎯 Project Objectives
 
